@@ -207,7 +207,7 @@
 ## Community
 
 - [LVGL Forum](https://forum.lvgl.io/) - Official community forum for Q&A, showcase, and discussions.
-- [LVGL GitHub Discussions](https://github.com/lvgl/lvgl/discussions) - Community discussions, Q&A, and feature ideas.
+- [LVGL GitHub Issues](https://github.com/lvgl/lvgl/issues) - Bug reports, feature requests, and implementation discussions.
 - [LVGL on GitHub Topics](https://github.com/topics/lvgl) - Discover LVGL-related repositories on GitHub.
 - [LVGL Services](https://lvgl.io/) - Commercial support, SLAs, consulting, and engineering assistance from LVGL maintainers.
 
