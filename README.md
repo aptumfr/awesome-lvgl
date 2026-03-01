@@ -70,6 +70,7 @@
 
 - [lv_binding_micropython](https://github.com/lvgl/lv_binding_micropython) - Official MicroPython bindings with auto-generated API. Runs on ESP32, STM32, Unix, and more.
 - [lv_micropython](https://github.com/lvgl/lv_micropython) - MicroPython fork with LVGL bindings for embedded devices, Unix, and JavaScript.
+- [lvgl_micropython](https://github.com/lvgl-micropython/lvgl_micropython) - Community-driven LVGL MicroPython spinoff focused on simpler builds, broader drivers, and device support. *(Community-maintained; LVGL version depends on branch/port)*
 - [PikaScript](https://docs.lvgl.io/master/integration/bindings/pikascript.html) - PikaScript binding for LVGL, ultra-lightweight Python-like scripting. *(LVGL master docs / current)*
 
 ### Rust
@@ -198,6 +199,10 @@
 ### Home Automation
 
 - [ESPHome LVGL Weather Forecast Display](https://community.home-assistant.io/t/4-day-weather-forecast-display-using-lvgl/833898) - 4-day weather forecast display using LVGL in ESPHome with Home Assistant.
+
+### Operating Systems
+
+- [MicroPythonOS](https://micropythonos.com/) - Open-source MicroPython-based OS with LVGL UI, app model, OTA updates, and ESP32/desktop targets. *(Built on `lvgl_micropython`; LVGL version follows that stack)*
 
 ## Community
 
