@@ -236,6 +236,7 @@
 
 - [X-TRACK / Deck](https://lvgl.io/demos) - High-performance ESP32 dashboard featuring 60 FPS animations with LVGL on a 1.3" IPS display.
 - [ESP32-C6 Crypto Monitor](https://github.com/thelastoutpostworkshop/ESP32-C6-LCD-1.47_LVGL9_Crypto_Monitor) - Cryptocurrency price monitor on ESP32-C6 with 1.47" display and LVGL 9.
+- [OpenCarMind](https://github.com/AlveeeRahman/OpenCarMind) - Car dashboard for the ESP-Mosaico and ESP32-S3 with LVGL screens, an AI-first soft real-time OS and on-chip neural networks.
 
 ### Home Automation
 
