@@ -124,6 +124,7 @@
 - [LVGL_Joystick](https://github.com/0015/LVGL_Joystick) - Virtual joystick widget for LVGL, available as Arduino library and ESP-IDF component.
 - [lvgl_kawaii_face](https://github.com/0015/lvgl_kawaii_face) - Kawaii-style animated face widget for LVGL 9.
 - [esp_rlottie](https://github.com/0015/esp_rlottie) - IDF component for rendering Lottie animations in LVGL on ESP32.
+- [GlassVGL](https://github.com/AlveeeRahman/GlassVGL) - Frosted-glass theme for LVGL 9 on ESP32, Arduino, Pico, STM32 and Zephyr. Free samples, paid theme.
 
 ## Conversion Tools
 
