@@ -223,6 +223,7 @@
 - [google_drive_menubar_lvgl_pro](https://github.com/giobauermeister/google_drive_menubar_lvgl_pro) - Google Drive menubar clone made with LVGL Pro.
 - [DontPanic](https://github.com/GlitchedPanda/DontPanic) - Offline Wikipedia reader for the CYD, inspired by The Hitchhiker's Guide to the Galaxy.
 - [WebScreen-Software](https://github.com/HW-Lab-Hardware-Design-Agency/WebScreen-Software) - Firmware for WebScreen open hardware project using LVGL 9.
+- [LumiLang engine](https://github.com/lumilang/lumilang-engine) - Draws a screen from a small design file on ESP32 and Linux; it changes without reflashing, and an AI can write the file. LumiLang's own renderer; LVGL still draws some parts. Website: [lumilang.ai](https://lumilang.ai).
 
 ### Gaming
 
