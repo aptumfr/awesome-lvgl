@@ -208,6 +208,7 @@
 - [esp32-lvgl-watchface](https://github.com/fbiego/esp32-lvgl-watchface) - Display pre-built binary watchfaces on ESP32 using LVGL, with a Kotlin script for watchface conversion.
 - [jarvis-lvgl-esp32](https://github.com/fbiego/jarvis-lvgl-esp32) - Jarvis-inspired LVGL UI for ESP32-S3 with BLE-synced time, weather, and notifications via Chronos app.
 - [ESP32-Watch-Projects](https://github.com/0015/ESP32-Watch-Projects) - ESP32-based watch firmware projects with LVGL.
+- [Keycore OS](https://github.com/keycoreossmartwatch/keycore-os) - Open-source smartwatch OS in C on LVGL 8.3 for ESP32-S3, with a Linux SDL simulator. No Wi-Fi or telemetry.
 
 ### UI Demos and Showcases
 
